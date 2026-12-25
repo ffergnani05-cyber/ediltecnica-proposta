@@ -10,6 +10,8 @@
   $('lente').addEventListener('click', () => { ri.value = ''; trova(); r.showModal(); ri.focus(); });
   ri.addEventListener('input', trova); ri.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); ro.querySelector('a')?.click(); } });
   $('rx').addEventListener('click', () => r.close()); r.addEventListener('click', e => { if (e.target === r || e.target.closest('a')) r.close(); });
+  /* pulsanti in basso: spariscono davanti al modulo */
+  const az = $('azioni'), mo = $('modulo'); if (az && mo) new IntersectionObserver(([e]) => az.classList.toggle('via', e.isIntersecting), { rootMargin: '0px 0px -25% 0px' }).observe(mo);
   /* prima e dopo */
   const pd = $('pd'); if (pd) $('pdr').addEventListener('input', e => pd.style.setProperty('--x', e.target.value + '%'));
 
