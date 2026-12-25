@@ -1,0 +1,5 @@
+Modelli 3D e animazioni realizzati per questa proposta. Villa, furgone e persona sono illustrazioni, non riproduzioni reali.
+
+- Furgone: carrozzeria dal progetto Webots, Cyberbotics Ltd., licenza Apache 2.0 (https://www.apache.org/licenses/LICENSE-2.0). Modificata: geometria alleggerita, vernice, vetri, ruote, fari e scritte.
+- Motore 3D: three.js, licenza MIT (https://threejs.org).
+- Caratteri: Barlow e Barlow Condensed, SIL Open Font License.
